@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Indique le sitemapindex aux robots
+Sitemap: https://www.example.com/sitemapindex.xml
