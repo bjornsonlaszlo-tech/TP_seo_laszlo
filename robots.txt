@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # Indique le sitemapindex aux robots
-Sitemap: https://www.example.com/sitemapindex.xml
+Sitemap: https://bjornsonlaszlo-tech/TP_seo_laszlo/sitemapindex.xml
